@@ -1,62 +1,17 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#eaf4ff">
-    <title>Weather Now</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="app.js" defer></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f5ef" />
+    <meta
+      name="description"
+      content="Dev Journal - a responsive React blog."
+    />
+    <title>Dev Journal</title>
   </head>
   <body>
-    <main class="weather-app">
-      <header class="intro">
-        <p class="eyebrow">YOUR LOCAL FORECAST</p>
-        <h1>Weather <span>Now</span></h1>
-        <p class="subtitle">A little sunshine, wherever you are.</p>
-      </header>
-
-      <form class="search" id="search-form">
-        <label class="sr-only" for="city-input">Search for a city</label>
-        <span class="search-icon" aria-hidden="true">⌕</span>
-        <input
-          id="city-input"
-          name="city"
-          type="search"
-          placeholder="Search a city..."
-          value="London"
-          autocomplete="off"
-          required
-        >
-        <button type="submit">Search</button>
-      </form>
-
-      <section class="weather-card" aria-live="polite" aria-busy="false">
-        <div class="card-top">
-          <div>
-            <p class="eyebrow">CURRENT WEATHER</p>
-            <h2 id="location">Search for a city</h2>
-            <p class="date" id="observation-time"></p>
-          </div>
-          <div class="weather-symbol" aria-hidden="true">☀️</div>
-        </div>
-
-        <div class="weather-details">
-          <div class="temperature">
-            <span id="temperature">--</span><span class="unit">°C</span>
-          </div>
-          <div class="detail">
-            <span class="detail-icon" aria-hidden="true">💨</span>
-            <div>
-              <p class="detail-label">Wind speed</p>
-              <p class="detail-value"><span id="wind-speed">--</span> <span>km/h</span></p>
-            </div>
-          </div>
-        </div>
-        <p class="status" id="status" role="status">Enter a city to see its weather.</p>
-      </section>
-
-      <footer>Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noreferrer">Open-Meteo</a></footer>
-    </main>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

@@ -1,18 +1,28 @@
-# Weather Now
+# Dev Journal
 
-A simple, responsive weather app that searches for a city and displays its current temperature and wind speed.
+A responsive multi-page React blog built for Dev Bootcamp Session 4.
+
+## Features
+
+- React Router routes for post list, detail, new post, about, and 404 pages
+- Shared navigation with active link styling
+- API loading with loading, error, empty, and success states
+- Controlled publish form with per-field validation
+- Responsive desktop and mobile layouts
 
 ## Run locally
 
-Open `index.html` in a browser. No build step or API key is required.
+```bash
+npm install
+npm run dev
+```
 
-## Usage
+## Routes
 
-Enter a city name and select **Search**. The app looks up the location and fetches its current weather.
+- `/` - Post list
+- `/posts/:id` - Post detail
+- `/new` - New post form
+- `/about` - About page
+- `*` - 404 page
 
-## Data source
-
-Weather and city search are provided by [Open-Meteo](https://open-meteo.com/):
-
-- [Geocoding API](https://open-meteo.com/en/docs/geocoding-api)
-- [Forecast API](https://open-meteo.com/en/docs)
+Posts are loaded from the [JSONPlaceholder posts API](https://jsonplaceholder.typicode.com/posts).
